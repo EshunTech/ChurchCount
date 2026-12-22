@@ -1,0 +1,298 @@
+/* GENERAL SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+  background: #123b32;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 14px;
+  color: #d5e7df;
+}
+
+/* MAIN CONTENT */
+
+main {
+  width: 92%;
+  max-width: 700px;
+  margin: 25px auto;
+}
+
+/* SECTIONS */
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+  color: #123b32;
+  margin-bottom: 18px;
+  font-size: 21px;
+}
+
+h3 {
+  margin: 18px 0 12px;
+  color: #333;
+}
+
+/* DASHBOARD CARDS */
+
+.stat-card {
+  background: #edf5f1;
+  padding: 18px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.stat-card p {
+  font-size: 30px;
+  font-weight: bold;
+  color: #168052;
+}
+
+/* FORM ELEMENTS */
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 16px;
+  background: white;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #168052;
+  border-color: #168052;
+}
+
+.check-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.check-label input {
+  width: auto;
+}
+
+/* TOTAL BOX */
+
+.total-box {
+  background: #edf5f1;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.total-box p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #168052;
+}
+
+/* BUTTON */
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 22px;
+  border: none;
+  border-radius: 8px;
+  background: #168052;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  background: #0d6040;
+}
+
+/* HISTORY */
+
+.history p {
+  color: #777;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  font-size: 13px;
+}
+
+#cancelEdit {
+  background: #777;
+  margin-top: 10px;
+}
+
+#cancelEdit:active {
+  background: #555;
+}
+
+.history button {
+  width: auto;
+  padding: 10px 16px;
+  margin: 12px 6px 0 0;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background: #2469a0;
+}
+
+.delete-btn {
+  background: #c0392b;
+}
+
+/* HISTORY RECORD CARDS */
+
+.record-card {
+  background: #edf5f1;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+}
+
+.record-card h3 {
+  color: #123b32;
+  margin-top: 0;
+}
+
+.record-card p {
+  margin: 8px 0;
+  color: #333;
+}
+
+.record-card .edit-btn {
+  background: #2469a0;
+}
+
+.record-card .delete-btn {
+  background: #c0392b;
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  main {
+    width: 94%;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+}
+
+.dashboard .stat-card {
+  padding: 22px 15px;
+}
+
+.dashboard .stat-card p {
+  margin-top: 5px;
+}
+
+/* ATTENDANCE REPORTS */
+
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.report-grid .stat-card {
+  margin-bottom: 0;
+}
+
+.report-breakdown {
+  background: #edf5f1;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+
+.report-breakdown h3 {
+  color: #123b32;
+  margin-bottom: 10px;
+}
+
+.report-breakdown p {
+  padding: 7px 0;
+  border-bottom: 1px solid #d5e7df;
+}
+
+.report-breakdown p:last-child {
+  border-bottom: none;
+}
+
+#reportTitle {
+  margin-top: 25px;
+  text-align: center;
+  color: #123b32;
+}
+
+#reportMessage {
+  margin-top: 15px;
+  color: #777;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 380px) {
+  .report-grid {
+    grid-template-columns: 1fr;
+  }
+}
